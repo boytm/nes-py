@@ -48,7 +48,7 @@ def play_human(env: gym.Env, callback=None, seed=None):
     state, _ = env.reset(seed=seed)
     viewer.show(env.unwrapped.screen)
     # prepare frame rate limiting
-    target_frame_duration = 1 / env.metadata['video.frames_per_second']
+    target_frame_duration = 1 / env.metadata['render_fps']
     last_frame_time = 0
     # start the main game loop
     try:
